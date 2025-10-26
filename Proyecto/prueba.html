@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navegación Corea del Sur</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "cherry-pink": "#ffb7c5",
+              "text-primary": "#ffffff",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="bg-gray-900 text-white">
+    <!-- 🌸 NAVBAR -->
+    <nav class="bg-black/40 backdrop-blur-md sticky top-0 z-50 py-3">
+      <div class="max-w-6xl mx-auto flex items-center justify-between px-6">
+        <!-- LOGO -->
+        <div class="text-cherry-pink font-bold text-xl">
+          🌸 <span>Corea del Sur</span>
+        </div>
+
+        <!-- BOTÓN HAMBURGUESA (Móvil) -->
+        <button
+          id="menuToggle"
+          class="flex flex-col justify-between w-6 h-5 md:hidden focus:outline-none"
+        >
+          <span class="block h-0.5 w-full bg-cherry-pink"></span>
+          <span class="block h-0.5 w-full bg-cherry-pink"></span>
+          <span class="block h-0.5 w-full bg-cherry-pink"></span>
+        </button>
+
+        <!-- LINKS -->
+        <ul
+          id="navLinks"
+          class="hidden md:flex space-x-6 text-text-primary font-medium"
+        >
+          <li>
+            <a href="Cultura.html" class="hover:text-cherry-pink">Cultura</a>
+          </li>
+          <li>
+            <a href="Turismo.html" class="text-cherry-pink font-semibold"
+              >Turismo</a
+            >
+          </li>
+          <li>
+            <a href="Gastronomia.html" class="hover:text-cherry-pink"
+              >Gastronomía</a
+            >
+          </li>
+          <li>
+            <a href="formulario.html" class="hover:text-cherry-pink"
+              >Contacto</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <!-- MENU MÓVIL -->
+      <ul
+        id="mobileMenu"
+        class="hidden flex-col items-center space-y-3 py-4 bg-black/60 backdrop-blur-md md:hidden"
+      >
+        <li>
+          <a href="Cultura.html" class="hover:text-cherry-pink">Cultura</a>
+        </li>
+        <li>
+          <a href="Turismo.html" class="text-cherry-pink font-semibold"
+            >Turismo</a
+          >
+        </li>
+        <li>
+          <a href="Gastronomia.html" class="hover:text-cherry-pink"
+            >Gastronomía</a
+          >
+        </li>
+        <li>
+          <a href="formulario.html" class="hover:text-cherry-pink">Contacto</a>
+        </li>
+      </ul>
+    </nav>
+
+    <script>
+      // Script para menú móvil
+      const menuToggle = document.getElementById("menuToggle");
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      menuToggle.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>
